@@ -10,6 +10,7 @@
         public int Length { get; set; }
         public string ImageUrl { get; set; } = string.Empty;
         public Genre? Genre { get; set; }
+        public List<Review> Reviews { get; set; } = new();
 
     }
 }

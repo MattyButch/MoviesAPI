@@ -22,7 +22,7 @@ namespace MoviesAPI.DTOs
 
         public DateTime CreatedDate { get; set; } = DateTime.Now;
 
-        public User user { get; set; } = null!;
+        public User? User { get; set; } = null!;
 
         
 
